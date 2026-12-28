@@ -1,27 +1,46 @@
+
 {
   "name": "Aishani Anand Srivastava",
-
-  "professional_summary": "Third-year Computational Cognitive Science student at UC Davis interested in AI, machine learning, human-centered technology, and software development. Aishani has worked on projects and experiences involving C++, generative AI research, AI-powered backend systems, and accessibility. She is interested in learning, building meaningful technology, and connecting with others in the technology industry.",
-
+  "professional_summary": "Aishani is a third-year Cognitive Science B.S. student at UC Davis with a Computational Emphasis and an intended minor in Computer Science. She is interested in software engineering, product management, artificial intelligence, machine learning, and human-centered technology. She enjoys building meaningful technology that combines technical problem-solving, creativity, and human behavior.",
+  "career_interests": {
+    "availability": "Open to Summer 2027 internships",
+    "target_roles": [
+      "Software Engineering",
+      "Product Management",
+      "Artificial Intelligence",
+      "Machine Learning"
+    ],
+    "interests": [
+      "Backend Development",
+      "AI-Powered Applications",
+      "Product Development",
+      "Human-Centered Technology",
+      "Accessibility"
+    ]
+  },
   "education": [
     {
       "school": "University of California, Davis",
-      "degree": "Bachelor of Science in Computational Cognitive Science",
-      "dates": "September 2026 - 2028",
+      "aliases": ["UC Davis", "UCD"],
+      "degree": "Cognitive Science, Bachelor of Science",
+      "emphasis": "Computational Emphasis",
+      "intended_minor": "Computer Science",
+      "dates": "September 2026 - June 2028",
       "expected_graduation": "June 2028",
-      "status": "Current student",
-      "relevant_coursework": [
-        "CS 100 - Software Construction",
-        "CS 010C - Introduction to Data Structures and Algorithms",
-        "CS 111 - Discrete Structures",
-        "CS 061 - Machine Organization and Assembly Language Programming"
-      ]
+      "status": "Current third-year undergraduate student"
     },
     {
       "school": "University of California, Riverside",
-      "degree": "Bachelor of Science in Computer Science",
+      "aliases": ["UC Riverside", "UCR"],
+      "major": "Computer Science, B.S. program",
       "dates": "September 2024 - June 2026",
-      "status": "Former student",
+      "status": "Former student who transferred to UC Davis",
+      "relevant_coursework": [
+        "Data Structures and Algorithms",
+        "Software Construction",
+        "Discrete Structures",
+        "Computer Organization and Assembly Language Programming"
+      ],
       "activities": [
         "UCR Afsana",
         "UCR Aag Finance Chair",
@@ -39,13 +58,32 @@
       ]
     }
   ],
-
   "skills": {
     "programming_languages": [
-      "C++",
       "Python",
+      "C++",
       "Java",
+      "JavaScript",
       "Assembly Language"
+    ],
+    "ai_and_data_technologies": [
+      "CrewAI",
+      "LangChain",
+      "YOLOv8",
+      "YOLOv8n",
+      "Depth Anything V2",
+      "TensorRT",
+      "BeautifulSoup",
+      "OpenAI API"
+    ],
+    "frameworks_and_tools": [
+      "Flask",
+      "REST APIs",
+      "Git",
+      "GitHub",
+      "Docker",
+      "Render",
+      "Jetson Orin Nano"
     ],
     "technical_interests_and_exposure": [
       "Artificial Intelligence",
@@ -54,17 +92,20 @@
       "Natural Language Processing",
       "Large Language Models",
       "Human-Centered Technology",
-      "Software Development",
-      "AI-Powered Backend Systems"
+      "Embedded AI",
+      "Computer Vision",
+      "AI-Powered Backend Systems",
+      "Product Development"
     ],
     "other_skills": [
       "Team Leadership",
       "Communication",
       "Financial Management",
-      "Project Planning"
+      "Project Planning",
+      "Collaboration",
+      "Design"
     ]
   },
-
   "certifications": [
     {
       "name": "Introduction to Prompt Engineering for Generative AI",
@@ -75,34 +116,34 @@
       "issuer": "Google via Coursera"
     }
   ],
-
   "experience": [
     {
       "company": "BambooBox",
-      "role": "Gen AI / Software Engineering Intern",
-      "dates": "June 2026 - August 2026",
-      "location": "Bengaluru, Karnataka, India",
+      "role": "Software Engineering Intern",
+      "dates": "June 2026 - September 2026",
+      "location": "Bengaluru, India",
       "work_type": "Remote",
       "details": [
-        "Developed components of a Python and Flask backend for a B2B news-signal pipeline that retrieves and processes recent company news.",
-        "Worked with CrewAI agents, web-search and scraping tools, and LLM-based workflows to collect and process correctly attributed company news.",
-        "Implemented handling for varying CrewAI response formats to improve reliability across the news-processing pipeline.",
-        "Built deduplication logic using normalized headlines and article URLs to filter repeated stories and reduce noise.",
-        "Collaborated with the engineering team through GitHub, contributing code and iterating on the pipeline through version control.",
-        "Gained hands-on experience building AI-powered backend systems and working with real-world unstructured web data."
+        "Developed Python and Flask backend features to automate company news retrieval and processing for a B2B intelligence platform.",
+        "Integrated CrewAI agents with web search and scraping tools to collect and attribute relevant company news.",
+        "Implemented data deduplication using normalized headlines and article URLs to reduce duplicate news results.",
+        "Improved pipeline reliability through response-format handling and logging to track filtered results.",
+        "Collaborated with the engineering team using GitHub and version control.",
+        "Gained hands-on experience building AI-powered backend systems and processing unstructured web data."
       ]
     },
     {
       "company": "Caspex",
       "role": "AI Research Intern",
       "dates": "July 2023 - October 2023",
+      "location": "Fremont, California",
       "work_type": "Hybrid",
       "details": [
         "Researched real-world applications of artificial intelligence across multiple industries.",
-        "Analyzed generative AI use cases, capabilities, limitations, and responsible AI practices.",
-        "Built foundational knowledge of NLP, tokens, and large language models through guided research.",
-        "Conducted literature review and technical analysis to evaluate AI trends and emerging use cases.",
-        "Authored and presented a research paper on AI integration to company mentors."
+        "Analyzed generative AI, natural language processing, and large language models, including their capabilities and limitations.",
+        "Conducted literature reviews and technical analysis.",
+        "Explored responsible AI practices and emerging AI use cases.",
+        "Authored a research paper and presented findings to company mentors."
       ]
     },
     {
@@ -112,79 +153,210 @@
       "location": "Australia",
       "work_type": "Remote",
       "details": [
-        "Gained hands-on exposure to how consumer technology products are developed and brought to market.",
-        "Learned about ALOGIC's product lines, including monitors, docking stations, chargers, and computer accessories.",
-        "Observed the product development process and how different business functions work together.",
-        "Built a stronger understanding of product strategy, customer needs, and the consumer electronics industry."
+        "Gained exposure to how consumer technology products are developed and brought to market.",
+        "Learned about monitors, docking stations, chargers, and computer accessories.",
+        "Observed the product development process and collaboration between different business functions.",
+        "Developed an understanding of product strategy, customer needs, and the consumer electronics industry."
       ]
     }
   ],
-
   "projects": [
     {
-      "name": "Text-Based Mystery Game - CS 100",
-      "dates": "July 2025 - August 2025",
-      "language": "C++",
+      "name": "AI Portfolio Assistant",
+      "aliases": [
+        "Aishani AI",
+        "AI Avatar",
+        "Portfolio Chatbot",
+        "Ask Me Anything"
+      ],
+      "dates": "September 2026",
+      "technologies": [
+        "Python",
+        "Flask",
+        "JavaScript",
+        "OpenAI API",
+        "REST APIs",
+        "Render"
+      ],
+      "details": [
+        "Built and deployed a full-stack AI assistant that answers questions using Aishani's professional portfolio data.",
+        "Developed REST API endpoints and custom knowledge retrieval to generate context-aware responses.",
+        "Designed a structured JSON knowledge base containing education, experience, projects, skills, and leadership information.",
+        "Integrated the assistant with a personal portfolio website to help recruiters and visitors learn more about Aishani."
+      ],
+      "purpose": "Make professional information more accessible through an interactive conversational experience."
+    },
+    {
+      "name": "AI-Powered News Signal Pipeline",
+      "associated_company": "BambooBox",
+      "dates": "June 2026 - September 2026",
+      "technologies": [
+        "Python",
+        "CrewAI",
+        "LangChain",
+        "OpenAI API",
+        "Flask"
+      ],
+      "details": [
+        "Built an AI-powered pipeline to retrieve and process unstructured company news into actionable business intelligence signals.",
+        "Automated company event research using LLM agents and web scraping.",
+        "Identified relevant business events such as funding, acquisitions, and leadership changes.",
+        "Implemented deduplication and response-format handling to improve pipeline reliability."
+      ]
+    },
+    {
+      "name": "EdgeVision Walking Aid",
       "associated_school": "University of California, Riverside",
+      "dates": "March 2026 - June 2026",
+      "technologies": [
+        "Python",
+        "YOLOv8n",
+        "Depth Anything V2",
+        "TensorRT",
+        "Jetson Orin Nano",
+        "TCP Communication"
+      ],
+      "details": [
+        "Developed an edge-based assistive technology prototype for visually impaired individuals.",
+        "Used YOLOv8n and Depth Anything V2 for real-time object detection and distance estimation.",
+        "Integrated dual Jetson Orin Nano devices using TCP communication.",
+        "Prioritized potential hazards and delivered spoken audio alerts.",
+        "Combined embedded systems, computer vision, artificial intelligence, and accessibility."
+      ],
+      "purpose": "Explore how real-time AI and embedded technology can support safer navigation for visually impaired individuals."
+    },
+    {
+      "name": "MiniDavis",
+      "associated_organization": "Machine Learning Student Network at UC Davis",
+      "dates": "September 2026 - Present",
+      "status": "Ongoing team project",
+      "technologies": [
+        "Python",
+        "Large Language Models",
+        "Qwen",
+        "Groq"
+      ],
+      "details": [
+        "Collaborating on a 2D virtual town featuring five AI-powered residents.",
+        "Exploring autonomous character interactions and decision-making using LLM agents.",
+        "Contributing to the development of resident behavior and interaction systems.",
+        "Working with interaction classifications such as cooperation, conflict, trade, and neutral behavior."
+      ]
+    },
+    {
+      "name": "Text-Based Mystery Game",
+      "aliases": ["Grimshire Manor", "C++ Mystery Game"],
+      "associated_school": "University of California, Riverside",
+      "dates": "July 2025 - August 2025",
+      "technologies": [
+        "C++",
+        "Object-Oriented Programming",
+        "GitHub"
+      ],
       "details": [
         "Developed an interactive text-based mystery game in C++ as part of CS 100.",
         "Implemented branching storylines, user input handling, and multiple possible outcomes.",
-        "Collaborated with a team using GitHub for version control, code reviews, and issue tracking.",
-        "Built reusable and organized code through modular function design."
+        "Used object-oriented programming and modular function design.",
+        "Collaborated with a team using GitHub for version control, code reviews, and issue tracking."
       ]
     }
   ],
-
   "leadership_and_involvement": [
+    {
+      "organization": "Women in Computer Science at UC Davis",
+      "aliases": ["WiCS", "WICS"],
+      "role": "Technical Director",
+      "status": "Current"
+    },
+    {
+      "organization": "Cognitive Science Student Association at UC Davis",
+      "aliases": ["CSSA"],
+      "role": "Director of Design",
+      "status": "Current"
+    },
+    {
+      "organization": "Machine Learning Student Network at UC Davis",
+      "aliases": ["MLSN"],
+      "role": "Member",
+      "dates": "September 2026 - Present",
+      "details": [
+        "Collaborating on the MiniDavis AI agent simulation project.",
+        "Exploring machine learning, autonomous agents, and LLM-based interactions."
+      ]
+    },
+    {
+      "organization": "Hackathon Organizing Team",
+      "role": "Finance Team Organizer"
+    },
+    {
+      "organization": "UC Davis Lashkara",
+      "role": "Competitive Dancer",
+      "status": "Current",
+      "details": [
+        "Participates in competitive Bollywood-fusion dance.",
+        "Collaborates with teammates through rehearsals, performances, and competitions."
+      ]
+    },
     {
       "organization": "UCR Aag - Competitive Bollywood Dance Team",
       "role": "Finance Lead",
       "dates": "September 2024 - June 2026",
       "details": [
         "Managed budgeting and financial planning for team travel, competitions, and costumes.",
-        "Led fundraising initiatives, secured sponsorships, and organized events to support team operations.",
-        "Established financial tracking and reporting processes to improve transparency and accountability.",
+        "Led fundraising initiatives, secured sponsorships, and organized events.",
+        "Established financial tracking and reporting processes.",
         "Participated in performances and competitions while managing financial responsibilities."
       ]
     },
     {
-      "organization": "AISC UCR - Artificial Intelligence Student Collective",
+      "organization": "Gamespawn UCR",
+      "role": "Treasurer"
+    },
+    {
+      "organization": "Artificial Intelligence Student Collective at UCR",
+      "aliases": ["AISC UCR"],
       "role": "Member",
       "dates": "September 2025 - June 2026",
       "details": [
         "Attended workshops and networking events focused on computing and artificial intelligence.",
-        "Gained exposure to machine learning fundamentals, generative AI tools, and real-world AI applications through workshops and peer-led discussions."
+        "Gained exposure to machine learning fundamentals, generative AI tools, and real-world AI applications."
       ]
     }
   ],
-
   "volunteering": [
     {
-      "organization": "Friends of Children with Special Needs (FCSN)",
+      "organization": "Friends of Children with Special Needs",
+      "aliases": ["FCSN"],
       "role": "Volunteer",
       "dates": "May 2022 - June 2024",
       "cause": "Children"
     }
   ],
-
   "interests": [
-    "Coding Projects",
-    "Robotics",
+    "Software Engineering",
+    "Product Management",
     "Artificial Intelligence",
     "Machine Learning",
+    "Robotics",
+    "Coding Projects",
     "Human-Centered Technology",
-    "Software Development",
-    "Product Management",
+    "Accessibility",
     "Tech Strategy",
-    "Open-Source Contributions"
+    "Open-Source Contributions",
+    "Competitive Dance",
+    "Creative Design"
   ],
-
   "answering_rules": [
     "Answer questions using only information contained in Aishani's approved professional knowledge base.",
     "Do not invent jobs, projects, skills, accomplishments, education, dates, or qualifications.",
-    "If the knowledge base does not contain enough information to answer a question, say that the information is not currently available.",
-    "When discussing current education, identify Aishani as a Computational Cognitive Science student at UC Davis.",
-    "Distinguish between skills Aishani has used directly and technologies or concepts she has only been exposed to.",
-    "Keep answers professional, conversational, and appropriate for recruiters, students, and professional connections."
+    "Aishani currently attends UC Davis and previously attended UC Riverside before transferring.",
+    "Do not imply that Aishani completed a degree at UC Riverside.",
+    "Identify her current major as Cognitive Science B.S. with a Computational Emphasis.",
+    "Her Computer Science minor is intended, not completed.",
+    "Distinguish between completed projects and ongoing projects.",
+    "Distinguish between hands-on technical skills and technologies she has only explored.",
+    "Do not invent contact information or disclose private information.",
+    "If information is unavailable, acknowledge that rather than guessing.",
+    "Keep answers concise, friendly, conversational, and appropriate for recruiters and professional connections."
   ]
 }
