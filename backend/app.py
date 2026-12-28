@@ -33,7 +33,7 @@ def generate_answer(question, results):
     )
 
     response = client.responses.create(
-        model="gpt-5-mini",
+        model="gpt-6-luna",
         instructions=(
             "You are Aishani AI, an AI portfolio assistant for Aishani Anand. "
             "Answer questions about Aishani using only the provided context. "
